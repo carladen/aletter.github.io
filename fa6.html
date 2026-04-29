@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>05.01.25</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    color: #444;
+    scroll-behavior: smooth;
+}
+
+/* ===== INTRO PAGE ===== */
+.intro {
+    height: 100vh;
+    background: #E5E2D2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+/* Fade-in animation */
+.fade-in {
+    opacity: 0;
+    animation: fadeIn 2s ease forwards;
+}
+
+.fade-in.delay1 { animation-delay: 1s; }
+.fade-in.delay2 { animation-delay: 2s; }
+
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+
+.intro h1 {
+    font-size: 2.5em;
+    margin: 10px;
+}
+
+.intro p {
+    font-size: 1.2em;
+    margin: 5px;
+}
+
+.scroll-down {
+    position: absolute;
+    bottom: 20px;
+    font-size: 1em;
+    opacity: 0.7;
+    animation: fadeIn 3s ease forwards;
+    animation-delay: 3s;
+}
+
+/* SECTION STYLING */
+section {
+    padding: 60px 20px;
+}
+
+/* ===== FEATURED ===== */
+.featured {
+    background: #CBD6B8;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.featured img {
+    width: 400px;
+    max-width: 90%;
+    border-radius: 15px;
+    margin: 20px;
+}
+
+.featured-text {
+    max-width: 400px;
+    margin: 20px;
+}
+
+/* ===== SLIDER ===== */
+.slider-section {
+    background: #B8CBD6;
+    text-align: center;
+}
+
+.slider {
+    max-width: 500px;
+    margin: auto;
+}
+
+.slides img {
+    width: 100%;
+    border-radius: 15px;
+    display: none;
+}
+
+.slides img.active {
+    display: block;
+}
+
+button {
+    background: #C9B8D6;
+    border: none;
+    padding: 10px 15px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+/* ===== CARDS ===== */
+.cards {
+    background: #E8C9B5;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.card img {
+    width: 100%;
+    display: block;
+}
+
+.card-overlay {
+    position: absolute;
+    bottom: 0;
+    background: rgba(255, 192, 203, 0.9);
+    width: 100%;
+    color: white;
+    padding: 15px;
+    transform: translateY(100%);
+    transition: 0.3s;
+}
+
+.card:hover .card-overlay {
+    transform: translateY(0);
+}
+
+button {
+
+            padding: 15px 30px;
+
+            font-size: 16px;
+
+            cursor: pointer;
+
+            border: none;
+
+            border-radius: 8px;
+
+            background-color: #A25D5D;
+
+            color: white;
+
+        }
+
+        button:hover {
+
+            background-color: #F6EFEF;
+
+        }
+ </style>
+
+</head>
+<body>
+<!-- 🎵 MUSIC -->
+<audio id="bgMusic" loop>
+    <source src="audio2.mp3" type="audio/mpeg">
+</audio>
+<!-- INTRO -->
+
+<section class="intro">
+    <div>
+        <h2 class="fade-in">To my significant other,</h2>
+        <h1 class="fade-in delay1">Happy First Anniversary!</h1>
+        <p class="fade-in delay2">i love you always in all ways ♡(˃͈ દ ˂͈ ༶ )</p>
+    </div>
+
+<div class="scroll-down">
+   <h2> Scroll Down ⬇</h2>
+</div>
+
+</section>
+<!-- FEATURED SECTION -->
+<section class="featured">
+    <img src="https://media.discordapp.net/attachments/1495646249154515107/1498213362452922448/92134A55-856D-4B89-A8CF-B59290DFD598.jpg?ex=69f0576d&is=69ef05ed&hm=c1fc2fa7d3d65ed8ff2000e587ed8e653828c3a9f4bfe7b99b7a5e17c710dd48&=&format=webp&width=463&height=823" alt="Featured Image">
+    <div class="featured-text">
+        <h2>This is a website dedicated to you, my one and only. </h2>
+        <p>Thank you for being my inspiration. My inspiration to do better on anything and everything. It may be that you inspire me to be better at school, to be a better person, to be able to accept things without it affecting too much of me because you were always by my side. — I hope you won't ever leave me, bambi.<br>
+<br>
+As the heading text says on this page, I dedicated this website to you, and you are the only person I am willing to make a website for. I decided to do this website to show you that not only can I show you my love through my actions, and words. But, another way to show you my love is through the mind that the Lord has given me. I know that I'm not really the best at being creative, but as long as I'm willing to do anything for you, I will make it possible. I love you forever, and endlessly.<br><br>
+I am delighted that I made the right decision, as well as I am glad that I decided to take a risk on trying to love you not as a friend, but this time as my person. You might know about this, but I promised myself to not let anyone bring my walls down after R because of the damage that it had caused me in the past. But don't worry, bebe ko. We all know that I'm over him and the situation.<br><br>
+The first day of May 2025. The day I decided to risk it all for you because I just knew you were the one. <br><br>
+I, for sure did enjoy making this website as I am making it for a special occasion for us. I hope you'll be able to appreciate this little website of ours for our first anniversary <3
+
+ </p>
+  </section>
+<!-- INTERACTIVE SLIDER -->
+<section class="slider-section">
+    <h2>Moments we've captured using a polaroid : )</h2>
+    <div class="slider">
+        <div class="slides">
+            <img src="https://media.discordapp.net/attachments/1495646249154515107/1495722872805654658/IMG_1748406647634.jpg?ex=69e747fa&is=69e5f67a&hm=c7cac7f2a0bcaa42c915c4e7ff3bd5f4422f62dafe4587cef05bdb89e2de6547&=&format=webp" class="active">
+            <img src="https://media.discordapp.net/attachments/1495646249154515107/1495750051220295710/IMG_1776684979965.jpg?ex=69e76149&is=69e60fc9&hm=8b4066313dbe7f7573935b0c6d8ff838743aaf94e8b25c373d9770ac3266a6e2&=&format=webp&width=520&height=823">
+            <img src="https://media.discordapp.net/attachments/1495646249154515107/1495750077757784186/IMG_1776684979787.jpg?ex=69e76150&is=69e60fd0&hm=63d957cf9b8f6ba93a14c63d9e26ba4db5772448b9290e13222b5fce42711438&=&format=webp&width=520&height=823">
+            <img src="https://media.discordapp.net/attachments/1495646249154515107/1495750088343949512/IMG_1776684979460.jpg?ex=69e76152&is=69e60fd2&hm=a1e90ac479cba40bcd1cb53d1ba925d7b0e783b5a604a12699a2dd1450aab833&=&format=webp&width=520&height=823">
+            <img src="https://media.discordapp.net/attachments/1495646249154515107/1495750130190647346/IMG_1776684750970.jpg?ex=69e7615c&is=69e60fdc&hm=57a74f07ccd03e97c4bcd0939d1ddc871496568c3f1753408753503c95455ad7&=&format=webp&width=520&height=823">
+            <img src="https://media.discordapp.net/attachments/1495646249154515107/1495750150189223999/IMG_1776684472976.jpg?ex=69e76161&is=69e60fe1&hm=bfd974542ac0819d877f85201ec0ec5a329b21f90e167849ea056bd5132c077e&=&format=webp&width=520&height=823">
+          
+        </div>
+        <div>
+            <button onclick="prevSlide()">⬅</button>
+            <button onclick="nextSlide()">➡</button>
+        </div>
+    </div>
+</section>
+
+<!-- CARD LAYOUT -->
+<section class="cards">
+  <h2>Looking back on how much we've grown within our friendship, then when we had a relationship 👴👵</h2>
+    <div class="card">
+        <img src="https://media.discordapp.net/attachments/1495646249154515107/1495750688158912663/IMG_5360.jpg?ex=69e761e1&is=69e61061&hm=c5b5cbb8c20ab189f488031dddf1a3d6fcd60242c3601da663cf1de07b34fae5&=&format=webp&width=924&height=693">
+        <div class="card-overlay">This my torpe era</div>
+    </div>
+
+    <div class="card">
+        <img src="https://media.discordapp.net/attachments/1495646249154515107/1495757250957021344/IMG_1796.png?ex=69e767fe&is=69e6167e&hm=97b69d2b6beb8a57d69d5877db05c8f5a52baa480aa6879b2d699c6c3e05b3b5&=&format=webp&quality=lossless&width=924&height=824">
+        <div class="card-overlay">I don't know how you didn't know</div>
+    </div>
+
+    <div class="card">
+        <img src="https://media.discordapp.net/attachments/1495646249154515107/1495750688565755944/IMG_8565.png?ex=69e761e1&is=69e61061&hm=08870d79ad230c1a926af0d6ab3417fb3851ffaa8c5a02ac010660b056405d60&=&format=webp&quality=lossless&width=924&height=824">
+        <div class="card-overlay">This da real soft launch</div>
+    </div>
+ <div class="card">
+        <img src="https://media.discordapp.net/attachments/1495646249154515107/1495751536842641548/att.qahC1xT7SScV74x8XYj4M0is2hZSHl5xhViASqcYGEg.jpg?ex=69e762ac&is=69e6112c&hm=4929427d01e21af0d3c034d0c5b650714a148113b259ebf11c0c6a7380af8bdf&=&format=webp&width=924&height=824">
+        <div class="card-overlay">This one was memorable for me, you made me nervous</div>
+    </div>
+
+    <div class="card">
+        <img src="https://media.discordapp.net/attachments/1495646249154515107/1495751537195090040/424BB9A6-ED87-4785-9172-78ECE61EE5BC.jpg?ex=69e762ac&is=69e6112c&hm=801f6ec577c99bad8825ac5727c3aef14e87a65059d0732d8eef5d918f43be59&=&format=webp&width=924&height=824">
+        <div class="card-overlay">Our most favorite filter 😚</div>
+    </div>
+
+    <div class="card">
+        <img src="https://media.discordapp.net/attachments/1495646249154515107/1495751537841143879/IMG_5137.jpg?ex=69e762ac&is=69e6112c&hm=d88ffc053c55e8d3bcab90eba0af06870608852744258e6645c289ae18d3e0d4&=&format=webp&width=924&height=824">
+        <div class="card-overlay">We're def showing this to our children</div>
+    </div>
+
+ <div class="card">
+        <img src="https://media.discordapp.net/attachments/1495646249154515107/1495751538931404932/IMG_6181.jpg?ex=69e762ac&is=69e6112c&hm=4b99296ba917851f0c6f55a1ef4e008070c90d9bc62d24104f2b1004f4e793fb&=&format=webp&width=924&height=824">
+        <div class="card-overlay">Yes, my lunch buddy, my everything</div>
+    </div>
+
+    <div class="card">
+        <img src="https://media.discordapp.net/attachments/1495646249154515107/1495751539355160586/IMG_8885.jpg?ex=69e762ac&is=69e6112c&hm=571196f1e7bac8de725f3a607516b2acd1574a5804b731f4448363f8f14c6db0&=&format=webp&width=924&height=824">
+        <div class="card-overlay">Soooooooo cute, this is one of my faves</div>
+    </div>
+
+    <div class="card">
+        <img src="https://media.discordapp.net/attachments/1495646249154515107/1495751540156268584/att.XGyCffQwIhH8vhuzURFqfaRKy-xCd6VCf40O96tqV_o.jpg?ex=69e762ac&is=69e6112c&hm=6e5d5a5b30245b2125616881cedfe7b7877d79edbea862895c7c5a7129c2d11a&=&format=webp&width=924&height=824">
+        <div class="card-overlay">I love this photo too</div>
+    </div>
+
+ <div class="card">
+        <img src="https://media.discordapp.net/attachments/1495646249154515107/1495760394298593420/IMG_1752925491015.jpg?ex=69e76aeb&is=69e6196b&hm=71e7492727a938b835f3fb44766a22f86065694d29d939344ea0023f9da2e56f&=&format=webp&width=924&height=824">
+        <div class="card-overlay">I love how they capture little moments of us</div>
+    </div> 
+
+<div class="card">
+        <img src="https://media.discordapp.net/attachments/1495646249154515107/1495760394654847047/IMG_0826.jpg?ex=69e76aeb&is=69e6196b&hm=719238af31462ac696ad2d3a4080995569f72a2f2653d92e50d83bbe8bee0476&=&format=webp&width=924&height=824">
+        <div class="card-overlay">Cute, laughing n playing too much</div>
+    </div>
+
+ <div class="card">
+        <img src="https://media.discordapp.net/attachments/1495646249154515107/1495760395011489923/IMG_9703.jpg?ex=69e76aec&is=69e6196c&hm=ae83c400a1b1e9f37c92dc17e1627d31a70c02d20efecc82c61db368b9973488&=&format=webp&width=924&height=824">
+        <div class="card-overlay">Awwwwwh, too cute. One day, we'll have our own place</div>
+    </div>
+
+<button onclick="window.location.href='ltm.html'">
+
+      ‧₊˚♪ 𝄞₊˚⊹<br><br>
+        Next Page
+
+    </button>
+
+    </section>
+
+<script>
+let index = 0;
+const slides = document.querySelectorAll(".slides img");
+
+function showSlide(i) {
+    slides.forEach(slide => slide.classList.remove("active"));
+    slides[i].classList.add("active");
+}
+
+function nextSlide() {
+    index = (index + 1) % slides.length;
+    showSlide(index);
+}
+
+function prevSlide() {
+    index = (index - 1 + slides.length) % slides.length;
+    showSlide(index);
+}
+</script>
+
+
+</body>
+</html>

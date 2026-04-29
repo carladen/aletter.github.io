@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>End Page</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Georgia, serif;
+        height: 100vh;
+        background: url("https://media.discordapp.net/attachments/1495646249154515107/1498889946805829704/IMG_8899.jpg?ex=69f2cd8b&is=69f17c0b&hm=39d0cf2c7b21e49528f557ff6b30c45f49d2c4d7f757a5633ac75f8a411f65af&=&format=webp&width=924&height=693") no-repeat center center/cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #000;
+        overflow: hidden;
+    }
+
+    .overlay {
+        background: rgba(255,255,255,0.6);
+        padding: 30px;
+        border-radius: 10px;
+        text-align: center;
+        max-width: 600px;
+
+        /* Text animation */
+        opacity: 0;
+        transform: translateY(30px);
+        animation: fadeUp 1.5s ease forwards;
+    }
+
+    h1 {
+        font-size: 28px;
+        margin-bottom: 10px;
+    }
+
+    p {
+        font-size: 18px;
+        margin: 8px 0;
+    }
+
+    .email {
+        margin-top: 10px;
+        font-weight: bold;
+    }
+
+    /* Heart Button */
+    .heart-btn {
+        position: fixed;
+        bottom: 60px;   /* moved up */
+        right: 60px;    /* moved inward */
+        width: 60px;
+        height: 60px;
+        background: pink;
+        transform: rotate(-45deg);
+        border: none;
+        cursor: pointer;
+
+        animation: heartbeat 1.5s infinite;
+    }
+
+    .heart-btn::before,
+    .heart-btn::after {
+        content: "";
+        position: absolute;
+        width: 60px;
+        height: 60px;
+        background: pink;
+        border-radius: 50%;
+    }
+
+    .heart-btn::before {
+        top: -30px;
+        left: 0;
+    }
+
+    .heart-btn::after {
+        left: 30px;
+        top: 0;
+    }
+
+    /* Animations */
+    @keyframes fadeUp {
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes heartbeat {
+        0%, 100% {
+            transform: rotate(-45deg) scale(1);
+        }
+        25% {
+            transform: rotate(-45deg) scale(1.1);
+        }
+        50% {
+            transform: rotate(-45deg) scale(1);
+        }
+        75% {
+            transform: rotate(-45deg) scale(1.1);
+        }
+    }
+/* Heart button */
+    .next-btn {
+        position: absolute;
+        bottom: 40px;
+        right: 60px;
+        font-size: 70px;
+        text-decoration: none;
+        color: pink;
+        transition: transform 0.2s ease;
+    }
+
+    .next-btn:hover {
+        transform: scale(1.15);
+    }
+
+
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+    <h1>You've reached the end of the website!</h1>
+    <p>But that doesn’t mean that’s all you get.</p>
+    <p>Email me to get a letter</p>
+    <p class="email">carlacalatraba@gmail.com</p>
+</div>
+
+<a href="ltr.html" class="next-btn">❤</a>
+
+
+</body>
+</html>
+</body>
+</html>

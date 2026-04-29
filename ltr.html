@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>A letter</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        width: 100%;
+        height: 100vh;
+        background-color: #d9d4c7;
+        font-family: Georgia, serif;
+        position: relative;
+    }
+
+    .container {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        padding-left: 80px;
+        gap: 80px;
+    }
+
+    /* Grid like the image */
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(2, 160px);
+        grid-template-rows: repeat(2, 160px);
+        gap: 20px;
+    }
+
+    .grid img {
+        width: 345px;
+        height: 418px;
+        object-fit: cover;
+        background: #222;
+    }
+
+    /* Text section */
+    .text {
+        max-width: 600px;
+    }
+
+    .text h1 {
+        font-size: 64px;
+        font-style: italic;
+        font-weight: 500;
+        margin-bottom: 20px;
+    }
+
+    .text p {
+        font-family: Arial, sans-serif;
+        font-size: 16px;
+        color: #333;
+        max-width: 420px;
+        line-height: 1.5;
+    }
+
+    /* Heart button */
+    .next-btn {
+        position: absolute;
+        bottom: 40px;
+        right: 60px;
+        font-size: 70px;
+        text-decoration: none;
+        color: pink;
+        transition: transform 0.2s ease;
+    }
+
+    .next-btn:hover {
+        transform: scale(1.15);
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="grid">
+        <img src="https://media.discordapp.net/attachments/1495646249154515107/1498536290570731610/IMG_8565.png?ex=69f1842d&is=69f032ad&hm=5c812bfbeb0ffe79d6e3aa0560bfff4655b89171d6a2f4e916a6af607d444af1&=&format=webp&quality=lossless&width=566&height=693">
+            </div>
+
+    <div class="text">
+        <h1>Welcome to our little website જ⁀➴ ♡ </h1>
+        <p>
+           I hope these long messages won’t turn into a goodbye. I hope I’m not doing all this just for you to end up with another girl. I hope I’m not shaping you into a better person just for you to do better on another relationship.<br><br>
+I love you, and I'll always do no matter what the circumstances are.<br><br>
+
+Click the pink heart to see more :)
+
+        </p>
+    </div>
+
+</div>
+
+<a href="fa6.html" class="next-btn">❤</a>
+
+</body>
+</html>
